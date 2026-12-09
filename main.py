@@ -12,14 +12,19 @@ is deterministic: the same line on every run.
 import os
 import sys
 
-# The line itself, in parts.
-AWAY = "Out until Monday"
-CARETAKER = "my inbox is being looked after by a colleague who is much nicer than me"
-REASSURANCE = "so you're in good hands"
+# The line itself, in parts. Wording notes (revised after the first draft):
+# - "I'm sorry in advance" is the voice: someone apologising before
+#   they have done anything wrong. Warm, a little self-deprecating.
+# - "babysat" beats "looked after": a human word, faintly silly, and it
+#   makes the inbox sound like something small that needs minding.
+# - "much nicer than me" does the reassurance work on its own: the
+#   sender is in better hands than usual, without saying so outright.
+AWAY = "Out until Monday, and I'm sorry in advance"
+CARETAKER = "my inbox is being babysat by a colleague much nicer than me"
 
 
 def build_line() -> str:
-    return f"{AWAY} \u2014 {CARETAKER}, {REASSURANCE}."
+    return f"{AWAY} \u2014 {CARETAKER}."
 
 
 def main() -> int:
